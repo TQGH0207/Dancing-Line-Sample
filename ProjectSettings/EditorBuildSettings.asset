@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/#Basic code/#GPU CPU Check/Checker Scene.unity
+    guid: 5494add29f53eab49bbc7ea2bb15def2
+  - enabled: 1
+    path: Assets/#Basic code/#Loader/Load.unity
+    guid: 1f61cf263fadd3c46a2ec5ab12b724c6
+  - enabled: 1
+    path: Assets/#Basic code/#Levels/Level.unity
+    guid: 46feacbd43cda7a4c88c7d0703c20343
+  m_configObjects: {}

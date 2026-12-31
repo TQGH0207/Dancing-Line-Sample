@@ -1,0 +1,6 @@
+{
+    "companyName": "",
+    "levelName": "",
+    "isDevelopment": false,
+    "versionNumber": "2027010101"
+}
