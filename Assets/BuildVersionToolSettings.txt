@@ -2,5 +2,5 @@
     "companyName": "",
     "levelName": "",
     "isDevelopment": false,
-    "versionNumber": "2027010101"
+    "versionNumber": "2027010201"
 }
